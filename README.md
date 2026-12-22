@@ -1,12 +1,20 @@
-I build small desktop apps that keep your data on your own computer. Each one is free, open source, runs on Windows and macOS, and updates itself.
+<p align="center"><a href="https://github.com/shainykowfo/voxly"><img src="assets/voxly.webp" width="20%" alt="Voxly: a dictated letter, laid out by itself"></a><a href="https://github.com/shainykowfo/agentic-os"><img src="assets/agentic-os.webp" width="20%" alt="Agentic OS: notes drawn as galaxies"></a><a href="https://github.com/shainykowfo/channelscribe"><img src="assets/channelscribe.webp" width="20%" alt="ChannelScribe: a lecture transcript with a search hit"></a><a href="https://github.com/shainykowfo/trading-workspace"><img src="assets/trading-workspace.webp" width="20%" alt="Trading Workspace: a result of +29 R and its curve"></a><a href="https://shainykowfo.github.io/felsenhaus/"><img src="assets/felsenhaus.webp" width="20%" alt="Felsenhaus: a house with a pool at night"></a></p>
 
-| | |
-|---|---|
-| **[Voxly](https://github.com/shainykowfo/voxly)** | Hold a key, speak, and the finished text lands in any app. A second key gives the task to a voice agent. |
-| **[ChannelScribe](https://github.com/shainykowfo/channelscribe)** | Turns YouTube channels and your own recordings into searchable text, with Whisper running locally. |
-| **[Agentic OS](https://github.com/shainykowfo/agentic-os)** | Your Markdown notes as a 3D brain, with your AI coding agents next to it. |
-| **[Trading Workspace](https://github.com/shainykowfo/trading-workspace)** | A trading journal that counts in R and shows what broken rules cost. |
+I trade futures and build the desktop tools I was missing. They are free and open source, run on Windows and macOS, update themselves, and collect nothing about you.
 
-For the web: **[Felsenhaus](https://shainykowfo.github.io/felsenhaus/)**, a concept site for an invented spa with online booking, a chat concierge and an admin panel ([about it](https://github.com/shainykowfo/felsenhaus)).
+### Apps
 
-Mostly Rust, TypeScript, Electron and Tauri.
+- **[Voxly](https://github.com/shainykowfo/voxly)** types what you say. Hold a key, speak, and finished text appears in any app, laid out as a letter or a list when it is one. <br>Rust, Tauri · [Download](https://github.com/shainykowfo/voxly/releases/latest)
+- **[Agentic OS](https://github.com/shainykowfo/agentic-os)** draws your Markdown notes as a universe you can fly through, read and question, with your AI coding agents next to it. <br>Electron, Three.js · [Download](https://github.com/shainykowfo/agentic-os/releases/latest)
+- **[ChannelScribe](https://github.com/shainykowfo/channelscribe)** turns YouTube channels and your own recordings into text you can search. Whisper runs on your computer. <br>Electron, whisper.cpp · [Download](https://github.com/shainykowfo/channelscribe/releases/latest)
+- **[Trading Workspace](https://github.com/shainykowfo/trading-workspace)** is a trading journal that counts in R and shows what your broken rules cost. <br>TypeScript, React, Tauri · [Download](https://github.com/shainykowfo/trading-workspace/releases/latest)
+
+### Web
+
+- **[Felsenhaus](https://shainykowfo.github.io/felsenhaus/)** is a booking site for a spa that does not exist. Lift the roof off the house, pick your rooms, and book a time by calendar or chat. <br>Three.js, Blender, GSAP · [About it](https://github.com/shainykowfo/felsenhaus)
+
+### Releases
+
+GitHub Actions builds every version from the public code. The apps check the signature of an update before they install it.
+
+Found a bug or missing something? Open an issue in the project's repository.
