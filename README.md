@@ -15,6 +15,7 @@ All of them are live at **[shainykowfo.github.io](https://shainykowfo.github.io/
 
 - **[HORA](https://shainykowfo.github.io/hora/)** is a residential tower you can take apart. Pick a floor, it slides out, and you fly into the rooms.
 - **[Felsenhaus](https://shainykowfo.github.io/felsenhaus/)** is a booking site for a private spa. Lift the roof off the house, choose your rooms, book by calendar or chat.
+- **[Quarter Turn](https://shainykowfo.github.io/quarter-turn/)** is a 10-second 3D product film for a bike workshop, modelled, lit and scored in code.
 - **[Screen to ad](https://shainykowfo.github.io/screen-to-ad/)** turns two screen recordings into a 15-second app ad.
 - **[One idea, six cuts](https://shainykowfo.github.io/one-idea-six-cuts/)** turns one idea into three short videos, each in two formats.
 
