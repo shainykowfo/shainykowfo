@@ -9,6 +9,7 @@ I trade futures and build the desktop tools I was missing. They are free and ope
 - **[ChannelScribe](https://github.com/shainykowfo/channelscribe)** turns YouTube channels and your own recordings into text you can search. Whisper runs on your computer. <br>Electron, whisper.cpp · [Download](https://github.com/shainykowfo/channelscribe/releases/latest)
 - **[Trading Workspace](https://github.com/shainykowfo/trading-workspace)** is a trading journal that counts in R and shows what your broken rules cost. <br>TypeScript, React, Tauri · [Download](https://github.com/shainykowfo/trading-workspace/releases/latest)
 - **[Maestro](https://github.com/shainykowfo/maestro)** is a small studio at the top of the screen where every Claude Code chat has a desk. See who works and who waits for you, answer there, and control your music. <br>Rust, Tauri · Windows · [Download](https://github.com/shainykowfo/maestro/releases/latest)
+- **[Jarvis Welcome](https://github.com/shainykowfo/jarvis-welcome)** greets you when you come home. Clap twice, say "Wake up, daddy's home", and a reactor assembles itself on your screens while a butler reports. <br>Electron, three.js, Python · Windows · [Download](https://github.com/shainykowfo/jarvis-welcome/releases/latest)
 
 ### Websites and videos
 
